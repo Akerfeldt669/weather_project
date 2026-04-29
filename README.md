@@ -266,6 +266,7 @@ This project is part of Master 1 WIA coursework at Souk-Ahras University.
 ## 📧 Contact
 
 For questions or suggestions, please create an issue in the repository.
+OR MAIL: mohamedayoub2005ii@gmail.com
 
 ---
 
