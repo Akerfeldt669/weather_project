@@ -239,7 +239,7 @@ Compared techniques:
 
 ## 📦 Dataset
 
-**Source**: Weather History CSV  
+**Source**: [Kaggle - Weather History Dataset](https://www.kaggle.com/datasets/budincsevity/szeged-weather)  
 **Records**: 96,429 rows  
 **Features**: 
 - Date (temporal)
