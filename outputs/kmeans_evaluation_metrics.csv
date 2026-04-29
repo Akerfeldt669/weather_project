@@ -1,0 +1,6 @@
+Metric,Value
+Number of Clusters,3.0
+Silhouette Score,0.29036228959711047
+Davies-Bouldin Score,1.260987645052903
+Calinski-Harabasz Score,39905.640486887416
+Inertia,316559.75180714857
